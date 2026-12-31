@@ -1,0 +1,65 @@
+{
+  "name": "@syzygy-pqc/neuro-privacy-verify",
+  "version": "1.0.0",
+  "description": "Apache-2.0 (€0 Forever) offline CLI & ESM verifier (24 fail-closed rules: NEURO-01..24) for EU AI Act Art. 5(1)(a)/(b)/(f) neural-emotion bans, 5 enacted US neurorights state laws (CO/CA/MT/CT/VT), Chile Ley 21.383, IEEE 2794-2026, P300/epsilon-LDP EEG privacy, EDF+ PII scrubbing, and LSL ML-KEM-1024/ML-DSA-87/SLH-DSA-256s streams via @noble/post-quantum.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Syzygy Holdings B.V. (Standalone EU Entity)",
+  "homepage": "https://syzygy-pqc.eu/?neuro=demo",
+  "bugs": {
+    "url": "https://github.com/arrowv14342492abdoul-ship-it/syzygy-neuro-privacy-verify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arrowv14342492abdoul-ship-it/syzygy-neuro-privacy-verify.git"
+  },
+  "bin": {
+    "neuro-privacy-verify": "bin/neuro-privacy-verify.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/neuro-privacy-verify.test.mjs",
+    "selftest": "node bin/neuro-privacy-verify.mjs --self-test"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "src/",
+    "action.yml",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "neuro-privacy",
+    "neurorights",
+    "bci-security",
+    "eeg-privacy",
+    "eu-ai-act-art5",
+    "ieee-2794-2026",
+    "edf-plus",
+    "lab-streaming-layer",
+    "local-differential-privacy",
+    "p300-side-channel",
+    "post-quantum-cryptography",
+    "ml-kem-1024",
+    "ml-dsa-87",
+    "slh-dsa",
+    "sarif",
+    "cyclonedx-cbom"
+  ],
+  "dependencies": {
+    "@noble/post-quantum": "^0.8.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

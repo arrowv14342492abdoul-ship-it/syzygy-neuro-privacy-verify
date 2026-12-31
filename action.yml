@@ -1,0 +1,36 @@
+name: 'SYZYGY Neuro-Privacy — EU AI Act Art. 5, 5-State US Neurorights, IEEE 2794-2026 & LSL PQC Verifier (24 Rules)'
+description: 'Apache-2.0 offline 24-rule BCI & neural-data privacy verifier (NEURO-01..24) with real FIPS 203/204/205 verification via @noble/post-quantum, OASIS SARIF 2.1.0 & CycloneDX 1.6 CBOM.'
+author: 'Syzygy Holdings B.V.'
+branding:
+  icon: 'shield'
+  color: 'purple'
+
+inputs:
+  bundle:
+    description: 'Path to JSON Neuro-Privacy compliance bundle (omit to run built-in 24-rule golden self-test)'
+    required: false
+    default: ''
+  profile:
+    description: 'Audit profile: all | eu-ai | us-states | biophysics | pqc-stream'
+    required: false
+    default: 'all'
+  strict:
+    description: 'Treat advisory MEDIUM/WARN findings (e.g., UNESCO soft-law or unenacted bill tagging) as exit code 2 (true/false)'
+    required: false
+    default: 'false'
+  sarif-out:
+    description: 'Optional path to write OASIS SARIF 2.1.0 output'
+    required: false
+    default: ''
+  cbom-out:
+    description: 'Optional path to write dynamic OWASP CycloneDX 1.6 CBOM output'
+    required: false
+    default: ''
+  license:
+    description: 'Optional base64 or path to offline ML-DSA-87 .syzygy-lic.json Pro/Trial license'
+    required: false
+    default: ''
+
+runs:
+  using: 'node24'
+  main: 'dist/action.mjs'
